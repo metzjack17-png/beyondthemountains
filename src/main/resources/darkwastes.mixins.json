@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.darkwastes.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ChunkGeneratorAccessor",
+    "MinecraftServerMixin",
+    "RandomStateAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

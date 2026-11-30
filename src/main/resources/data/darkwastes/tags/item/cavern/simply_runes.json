@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "simplyswords:runic_tablet",
+      "required": false
+    },
+    {
+      "id": "simplyswords:runefused_gem",
+      "required": false
+    },
+    {
+      "id": "simplyswords:netherfused_gem",
+      "required": false
+    }
+  ]
+}

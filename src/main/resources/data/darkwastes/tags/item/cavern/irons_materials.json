@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "irons_spellbooks:arcane_essence",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:magic_cloth",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ancient_knowledge_fragment",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:mithril_scrap",
+      "required": false
+    }
+  ]
+}

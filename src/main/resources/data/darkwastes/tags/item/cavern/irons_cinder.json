@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "irons_spellbooks:cinder_essence",
+      "required": false
+    }
+  ]
+}
